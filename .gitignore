@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.stl
+.idea/
+*.log
+*_log.txt
+*_log*.txt
+training_data/*.jsonl
+

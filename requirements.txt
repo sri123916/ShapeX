@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+openai
+google-genai
+matplotlib
+pydantic
+numpy
+numpy-stl
+python-dotenv
+
